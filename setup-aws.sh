@@ -129,6 +129,8 @@ aws iam attach-role-policy \
   --policy-arn arn:aws:iam::aws:policy/AmazonVPCFullAccess \
   && echo "      ✓ attached"
 
+# Print the values to configure as GitHub Actions variables.
+# AWS_REGION is printed as us-east-1 by default — change it if you deploy elsewhere.
 echo ""
 echo "=== Setup complete ==="
 echo ""
